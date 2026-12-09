@@ -1,0 +1,59 @@
+{
+  "tests": [
+    {
+      "condition": "Duplicate identifiers",
+      "injected_n": 1,
+      "correctly_identified": 1,
+      "missed": 0,
+      "false_positive_controls": 0
+    },
+    {
+      "condition": "Completely missing segments",
+      "injected_n": 1,
+      "correctly_identified": 1,
+      "missed": 0,
+      "false_positive_controls": 0
+    },
+    {
+      "condition": "Partial segment coverage",
+      "injected_n": 1,
+      "correctly_identified": 1,
+      "missed": 0,
+      "false_positive_controls": 0
+    },
+    {
+      "condition": "Extreme IMT values",
+      "injected_n": 1,
+      "correctly_identified": 1,
+      "missed": 0,
+      "false_positive_controls": 0
+    },
+    {
+      "condition": "Invalid probabilities",
+      "injected_n": 1,
+      "correctly_identified": 1,
+      "missed": 0,
+      "false_positive_controls": 0
+    },
+    {
+      "condition": "Endpoint discordance",
+      "injected_n": 1,
+      "correctly_identified": 1,
+      "missed": 0,
+      "false_positive_controls": 0
+    },
+    {
+      "condition": "Normal control records",
+      "injected_n": 5,
+      "correctly_identified": "\u2014",
+      "missed": "\u2014",
+      "false_positive_controls": 0
+    }
+  ],
+  "boundary_conditions": [
+    "threshold exactly 1.1 mm retained as a valid conformance boundary",
+    "non-numeric values are coerced to missing and require review in the row-level audit",
+    "invalid probability range is blocked from performance evaluation",
+    "multiple flags are retained for the same row"
+  ]
+}

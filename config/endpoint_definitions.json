@@ -1,0 +1,23 @@
+{
+  "threshold_mm": 1.1,
+  "designated_field": "designated_imt",
+  "segment_fields": [
+    "segment_1",
+    "segment_2",
+    "segment_3",
+    "segment_4",
+    "segment_5",
+    "segment_6"
+  ],
+  "cca_fields": [
+    "cca_left_max_imt",
+    "cca_right_max_imt"
+  ],
+  "prediction_field": "prediction_probability",
+  "allowed_probability_range": [
+    0,
+    1
+  ],
+  "extreme_value_review_mm": 4.0,
+  "provenance_status": "unresolved"
+}

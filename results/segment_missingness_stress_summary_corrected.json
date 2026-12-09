@@ -1,0 +1,173 @@
+{
+  "reference_distribution_counts": [
+    308,
+    62,
+    38,
+    17,
+    28
+  ],
+  "reference_distribution_denominator": 453,
+  "reference_probabilities": [
+    0.6799116997792495,
+    0.1368653421633554,
+    0.08388520971302428,
+    0.037527593818984545,
+    0.06181015452538632
+  ],
+  "analytic_n": 273,
+  "seed": 20261211,
+  "repetitions": 1000,
+  "removal_rule": "For each sampled count, positions were sampled uniformly without replacement from the six bilateral CCA, bulb and ICA fields; patients with all six segments missing were excluded rather than coded negative.",
+  "results": [
+    {
+      "condition": "remove_1",
+      "n": 273,
+      "reps": 1000,
+      "delta_brier_median": 0.006112129225841298,
+      "delta_brier_ci": [
+        -0.00040506749798157314,
+        0.01396895554607465
+      ],
+      "delta_auc_median": -0.004705636298537763,
+      "delta_auc_ci": [
+        -0.05646018041488805,
+        0.03970986719842081
+      ],
+      "delta_offset_median": -0.35340687280435734,
+      "delta_offset_ci": [
+        -0.5387945191997874,
+        -0.142684254416235
+      ],
+      "prevalence_median": 0.8827838827838828,
+      "prevalence_ci": [
+        0.8644688644688645,
+        0.9010989010989011
+      ],
+      "changed_labels_median": 8.0,
+      "changed_labels_ci": [
+        3.0,
+        13.0
+      ]
+    },
+    {
+      "condition": "remove_2",
+      "n": 273,
+      "reps": 1000,
+      "delta_brier_median": 0.014957901746763036,
+      "delta_brier_ci": [
+        0.004753301860407369,
+        0.02680877555641942
+      ],
+      "delta_auc_median": -0.011300680179186728,
+      "delta_auc_ci": [
+        -0.06063914705422095,
+        0.03916687280038942
+      ],
+      "delta_offset_median": -0.7053354559889631,
+      "delta_offset_ci": [
+        -0.9428618055749165,
+        -0.5033933816033924
+      ],
+      "prevalence_median": 0.8461538461538461,
+      "prevalence_ci": [
+        0.8168498168498168,
+        0.8681318681318682
+      ],
+      "changed_labels_median": 18.0,
+      "changed_labels_ci": [
+        12.0,
+        26.0
+      ]
+    },
+    {
+      "condition": "remove_3",
+      "n": 273,
+      "reps": 1000,
+      "delta_brier_median": 0.02981215088492946,
+      "delta_brier_ci": [
+        0.014943286899325085,
+        0.04478814490061609
+      ],
+      "delta_auc_median": -0.0204910344325146,
+      "delta_auc_ci": [
+        -0.0757478668311527,
+        0.037457858371165616
+      ],
+      "delta_offset_median": -1.1792438407746486,
+      "delta_offset_ci": [
+        -1.392383534658001,
+        -0.9705393589019883
+      ],
+      "prevalence_median": 0.7838827838827839,
+      "prevalence_ci": [
+        0.7509157509157509,
+        0.8131868131868132
+      ],
+      "changed_labels_median": 35.0,
+      "changed_labels_ci": [
+        27.0,
+        44.0
+      ]
+    },
+    {
+      "condition": "remove_max",
+      "n": 273,
+      "reps": 1000,
+      "delta_brier_median": 0.037495918375962084,
+      "delta_brier_ci": [
+        0.037495918375962084,
+        0.037495918375962084
+      ],
+      "delta_auc_median": -0.0019722338774667003,
+      "delta_auc_ci": [
+        -0.0019722338774667003,
+        -0.0019722338774667003
+      ],
+      "delta_offset_median": -1.4813885438173093,
+      "delta_offset_ci": [
+        -1.4813885438173093,
+        -1.4813885438173093
+      ],
+      "prevalence_median": 0.7362637362637363,
+      "prevalence_ci": [
+        0.7362637362637363,
+        0.7362637362637363
+      ],
+      "changed_labels_median": 48.0,
+      "changed_labels_ci": [
+        48.0,
+        48.0
+      ]
+    },
+    {
+      "condition": "empirical_missing_segment_count",
+      "n": 273,
+      "reps": 1000,
+      "delta_brier_median": 0.0064088238991602264,
+      "delta_brier_ci": [
+        -0.0005092491686172165,
+        0.015510457305311517
+      ],
+      "delta_auc_median": -0.010911791215336697,
+      "delta_auc_ci": [
+        -0.06291689366509645,
+        0.03337452232792407
+      ],
+      "delta_offset_median": -0.35340687280435734,
+      "delta_offset_ci": [
+        -0.5387945191997874,
+        -0.142684254416235
+      ],
+      "prevalence_median": 0.8827838827838828,
+      "prevalence_ci": [
+        0.8644688644688645,
+        0.9010989010989011
+      ],
+      "changed_labels_median": 8.0,
+      "changed_labels_ci": [
+        3.0,
+        13.0
+      ]
+    }
+  ]
+}

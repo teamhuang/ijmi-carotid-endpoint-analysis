@@ -1,0 +1,18 @@
+# Local / generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Source data are intentionally not published in this repository.
+# Supply authorized files locally and set CAROTID_DATA_DIR when needed.
+data/*.csv
+data/*.xls
+data/*.xlsx
+
+# Local operating-system/editor files
+.DS_Store
+Thumbs.db
+*.swp
+

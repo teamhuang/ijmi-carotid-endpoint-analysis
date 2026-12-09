@@ -1,0 +1,116 @@
+{
+  "n_rows": 6,
+  "dimensions": {
+    "provenance": {
+      "status": "unresolved"
+    },
+    "conformance": {
+      "threshold_mm": 1.1,
+      "required_fields": [
+        "designated_imt",
+        "segment_1",
+        "segment_2",
+        "segment_3",
+        "segment_4",
+        "segment_5",
+        "segment_6"
+      ]
+    },
+    "completeness": {
+      "designated_available": 6,
+      "segment_available": 4,
+      "segment_count_distribution": {
+        "0": 2,
+        "1": 3,
+        "2": 1
+      }
+    },
+    "plausibility": {
+      "extreme_value_review_mm": 4.0
+    },
+    "concordance": {
+      "paired_n": 4,
+      "discordant_n": 3,
+      "discordant_rate": 0.75
+    },
+    "fitness_for_purpose": {
+      "status": "requires paired model evaluation when predictions are supplied"
+    }
+  },
+  "flags": [
+    {
+      "row": 0,
+      "type": "duplicate_patient_id",
+      "action": "review_duplicate_record"
+    },
+    {
+      "row": 1,
+      "type": "duplicate_patient_id",
+      "action": "review_duplicate_record"
+    },
+    {
+      "row": 1,
+      "type": "no_segment_measurements",
+      "action": "cannot_construct_segment_endpoint"
+    },
+    {
+      "row": 4,
+      "type": "no_segment_measurements",
+      "action": "cannot_construct_segment_endpoint"
+    },
+    {
+      "row": 0,
+      "type": "incomplete_segment_coverage",
+      "action": "report_coverage_and_review"
+    },
+    {
+      "row": 2,
+      "type": "incomplete_segment_coverage",
+      "action": "report_coverage_and_review"
+    },
+    {
+      "row": 3,
+      "type": "incomplete_segment_coverage",
+      "action": "report_coverage_and_review"
+    },
+    {
+      "row": 5,
+      "type": "incomplete_segment_coverage",
+      "action": "report_coverage_and_review"
+    },
+    {
+      "row": 2,
+      "type": "extreme_imt_value",
+      "field": "designated_imt",
+      "action": "review_do_not_delete"
+    },
+    {
+      "row": 2,
+      "type": "invalid_prediction_probability",
+      "action": "block_performance_evaluation"
+    },
+    {
+      "row": 2,
+      "type": "endpoint_discordance",
+      "action": "include_in_patient_level_difference_list"
+    },
+    {
+      "row": 3,
+      "type": "endpoint_discordance",
+      "action": "include_in_patient_level_difference_list"
+    },
+    {
+      "row": 5,
+      "type": "endpoint_discordance",
+      "action": "include_in_patient_level_difference_list"
+    }
+  ],
+  "flag_counts": {
+    "incomplete_segment_coverage": 4,
+    "endpoint_discordance": 3,
+    "duplicate_patient_id": 2,
+    "no_segment_measurements": 2,
+    "extreme_imt_value": 1,
+    "invalid_prediction_probability": 1
+  }
+}

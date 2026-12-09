@@ -1,0 +1,60 @@
+{
+  "n_complete_six_score_complete_with_cca": 273,
+  "cca_fields": [
+    "0M_Left_CCA_max_IMT",
+    "0M_Right_CCA_max_IMT"
+  ],
+  "threshold_mm": 1.1,
+  "metrics": {
+    "D_designated": {
+      "n": 273,
+      "positive_n": 184,
+      "prevalence": 0.673992673992674,
+      "auc": 0.6177943331704935,
+      "brier": 0.21877772695466305,
+      "bss": 0.0043181966167511465,
+      "offset": 0.12366491217067586
+    },
+    "C_CCA": {
+      "n": 273,
+      "positive_n": 148,
+      "prevalence": 0.5421245421245421,
+      "auc": 0.5488108108108108,
+      "brier": 0.2773169445615641,
+      "bss": -0.11719754385020598,
+      "offset": -0.5305537105989724
+    },
+    "S_six_segment": {
+      "n": 273,
+      "positive_n": 249,
+      "prevalence": 0.9120879120879121,
+      "auc": 0.6291834002677376,
+      "brier": 0.16745278721681747,
+      "bss": -1.0883682694916645,
+      "offset": 1.954833620235613
+    }
+  },
+  "pairwise_agreement": {
+    "D_designated_vs_S_six_segment": {
+      "agreement": 0.7252747252747253,
+      "kappa": 0.2295970199796817,
+      "discordant": 75,
+      "up": 70,
+      "down": 5
+    },
+    "C_CCA_vs_D_designated": {
+      "agreement": 0.684981684981685,
+      "kappa": 0.3509344244166759,
+      "discordant": 86,
+      "up": 61,
+      "down": 25
+    },
+    "C_CCA_vs_S_six_segment": {
+      "agreement": 0.63003663003663,
+      "kappa": 0.20486201228479967,
+      "discordant": 101,
+      "up": 101,
+      "down": 0
+    }
+  }
+}

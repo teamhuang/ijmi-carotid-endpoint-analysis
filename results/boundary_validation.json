@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "condition": "IMT exactly 1.1 mm",
+      "status": "Pass"
+    },
+    {
+      "condition": "Non-numeric or empty values",
+      "status": "Pass"
+    },
+    {
+      "condition": "Probability 0 or 1",
+      "status": "Pass"
+    },
+    {
+      "condition": "Probability <0 or >1",
+      "status": "Pass"
+    },
+    {
+      "condition": "All labels positive or negative",
+      "status": "Pass"
+    },
+    {
+      "condition": "Multiple simultaneous flags",
+      "status": "Pass"
+    },
+    {
+      "condition": "Row-order permutation",
+      "status": "Pass"
+    },
+    {
+      "condition": "Alternative field configuration",
+      "status": "Pass"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "n": 400,
+  "paired_bss": {
+    "designated": 0.03699367257783415,
+    "segment": -0.5849751180201739,
+    "difference": 0.621968790598008,
+    "brier_designated": 0.21980017544456298,
+    "brier_segment": 0.17037491909268113,
+    "prevalence_designated": 0.6475,
+    "prevalence_segment": 0.8775,
+    "bootstrap_usable": 2000,
+    "ci_designated": [
+      -0.04625224900927571,
+      0.10975796247974712
+    ],
+    "ci_segment": [
+      -1.021092875096608,
+      -0.3115887538985855
+    ],
+    "ci_difference": [
+      0.34715890850017683,
+      1.0554277336354358
+    ]
+  },
+  "complete_case_comparison": {
+    "paired_n": 400,
+    "excluded_endpoint_complete_n": 53,
+    "paired_discordance_n": 120,
+    "paired_discordance_rate": 0.3,
+    "excluded_discordance_n": 24,
+    "excluded_discordance_rate": 0.4528301886792453,
+    "variables": [
+      {
+        "variable": "Age",
+        "included_n": 400,
+        "included": 69.375,
+        "excluded_n": 53,
+        "excluded": 69.84905660377359,
+        "SMD": -0.05121567929240052
+      },
+      {
+        "variable": "Male",
+        "included_n": 400,
+        "included": 0.675,
+        "excluded_n": 53,
+        "excluded": 0.660377358490566,
+        "SMD": 0.03087815825733989
+      },
+      {
+        "variable": "HbA1c",
+        "included_n": 400,
+        "included": 6.937750000000001,
+        "excluded_n": 53,
+        "excluded": 7.0452830188679245,
+        "SMD": -0.18979385824902503
+      },
+      {
+        "variable": "HDL-C",
+        "included_n": 400,
+        "included": 1.3645978794931473,
+        "excluded_n": 41,
+        "excluded": 1.2571666445911935,
+        "SMD": 0.2887643545382166
+      },
+      {
+        "variable": "Ever-smoker",
+        "included_n": 400,
+        "included": 0.3675,
+        "excluded_n": 53,
+        "excluded": 0.33962264150943394,
+        "SMD": 0.058026319538619336
+      },
+      {
+        "variable": "Statin",
+        "included_n": 400,
+        "included": 0.745,
+        "excluded_n": 50,
+        "excluded": 0.78,
+        "SMD": -0.08186679071427724
+      },
+      {
+        "variable": "Segments observed",
+        "included_n": 400,
+        "included": 5.34,
+        "excluded_n": 53,
+        "excluded": 5.30188679245283,
+        "SMD": 0.03165838033625369
+      },
+      {
+        "variable": "Designated IMT",
+        "included_n": 400,
+        "included": 1.5720325000000002,
+        "excluded_n": 53,
+        "excluded": 1.3464150943396227,
+        "SMD": 0.2327179747396859
+      }
+    ]
+  },
+  "discordance_by_segment_count": [
+    {
+      "segments": 2,
+      "n": 28,
+      "discordant": 10,
+      "rate": 0.35714285714285715
+    },
+    {
+      "segments": 3,
+      "n": 17,
+      "discordant": 8,
+      "rate": 0.47058823529411764
+    },
+    {
+      "segments": 4,
+      "n": 38,
+      "discordant": 11,
+      "rate": 0.2894736842105263
+    },
+    {
+      "segments": 5,
+      "n": 62,
+      "discordant": 24,
+      "rate": 0.3870967741935484
+    },
+    {
+      "segments": 6,
+      "n": 308,
+      "discordant": 91,
+      "rate": 0.29545454545454547
+    }
+  ],
+  "discordance_factors": [
+    {
+      "variable": "Age",
+      "n": 453,
+      "OR": 0.9701839737702888,
+      "CI_low": 0.9495302666756954,
+      "CI_high": 0.9912869299638525,
+      "p": 0.005832384434758854
+    },
+    {
+      "variable": "Male",
+      "n": 453,
+      "OR": 0.8731753554502361,
+      "CI_low": 0.5746071221498854,
+      "CI_high": 1.3268808756024537,
+      "p": 0.5252843228927931
+    },
+    {
+      "variable": "HbA1c",
+      "n": 453,
+      "OR": 1.0573464129801249,
+      "CI_low": 0.7603740152699674,
+      "CI_high": 1.4703046324446036,
+      "p": 0.7402798482867716
+    },
+    {
+      "variable": "HDL-C",
+      "n": 441,
+      "OR": 1.1703791190540227,
+      "CI_low": 0.6972541733236132,
+      "CI_high": 1.9645451181572453,
+      "p": 0.5516027346069201
+    },
+    {
+      "variable": "Ever-smoker",
+      "n": 453,
+      "OR": 0.7842914555303158,
+      "CI_low": 0.5167938917810627,
+      "CI_high": 1.190248369805522,
+      "p": 0.2536020794016577
+    },
+    {
+      "variable": "Statin",
+      "n": 450,
+      "OR": 1.3956845238095217,
+      "CI_low": 0.8680916563363594,
+      "CI_high": 2.2439281333751753,
+      "p": 0.16879643140015854
+    },
+    {
+      "variable": "Segments observed",
+      "n": 453,
+      "OR": 0.9013414077599429,
+      "CI_low": 0.7644716028480526,
+      "CI_high": 1.062716169333176,
+      "p": 0.21642355609132002
+    },
+    {
+      "variable": "Designated IMT",
+      "n": 453,
+      "OR": 0.028564095139378926,
+      "CI_low": 0.012564266191430125,
+      "CI_high": 0.06493873328535557,
+      "p": 2.1531287385831324e-17
+    }
+  ],
+  "calibration_curve": [
+    {
+      "bin": 1,
+      "n": 40,
+      "mean_pred": 0.2710815200483252,
+      "designated": 0.35,
+      "segment": 0.75
+    },
+    {
+      "bin": 2,
+      "n": 40,
+      "mean_pred": 0.4500677920471885,
+      "designated": 0.525,
+      "segment": 0.775
+    },
+    {
+      "bin": 3,
+      "n": 40,
+      "mean_pred": 0.5308750257707116,
+      "designated": 0.675,
+      "segment": 0.875
+    },
+    {
+      "bin": 4,
+      "n": 40,
+      "mean_pred": 0.5925817163252962,
+      "designated": 0.6,
+      "segment": 0.75
+    },
+    {
+      "bin": 5,
+      "n": 40,
+      "mean_pred": 0.6589618901102325,
+      "designated": 0.6,
+      "segment": 0.95
+    },
+    {
+      "bin": 6,
+      "n": 40,
+      "mean_pred": 0.709949218930787,
+      "designated": 0.75,
+      "segment": 0.975
+    },
+    {
+      "bin": 7,
+      "n": 40,
+      "mean_pred": 0.7539674386348484,
+      "designated": 0.75,
+      "segment": 0.95
+    },
+    {
+      "bin": 8,
+      "n": 40,
+      "mean_pred": 0.7984379351618216,
+      "designated": 0.8,
+      "segment": 0.875
+    },
+    {
+      "bin": 9,
+      "n": 40,
+      "mean_pred": 0.8424193076109574,
+      "designated": 0.675,
+      "segment": 0.95
+    },
+    {
+      "bin": 10,
+      "n": 40,
+      "mean_pred": 0.901729621421271,
+      "designated": 0.75,
+      "segment": 0.925
+    }
+  ],
+  "data_quality_summary": {
+    "all_allocation": 463,
+    "endpoint_complete": 453,
+    "score_complete": 404,
+    "paired": 400,
+    "segment_missing": 10
+  }
+}

@@ -1,0 +1,7 @@
+ID,designated_imt,segment_1,segment_2,segment_3,segment_4,segment_5,segment_6,prediction_probability
+1,1.2,1.1,,,,,,0.2
+1,1.0,,,,,,,0.3
+2,5.2,0.8,,,,,,1.2
+3,1.0,1.2,,,,,,0.4
+4,1.3,,,,,,,0.5
+5,1.0,0.9,1.2,,,,,0.6

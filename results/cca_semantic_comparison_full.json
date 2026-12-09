@@ -1,0 +1,234 @@
+{
+  "analysis_name": "Anatomical scope harmonization of carotid ultrasound endpoints and its impact on prediction model evaluation",
+  "analysis_type": "post hoc exploratory",
+  "n": 273,
+  "threshold_mm": 1.1,
+  "cca_fields": [
+    "0M_Left_CCA_max_IMT",
+    "0M_Right_CCA_max_IMT"
+  ],
+  "six_segment_fields": [
+    "0M_Right_CCA_max_IMT",
+    "0M_Right_Bulb_max_IMT",
+    "0M_Right_ICA_max_IMT",
+    "0M_Left_CCA_max_IMT",
+    "0M_Left_Bulb_max_IMT",
+    "0M_Left_ICA_max_IMT"
+  ],
+  "point_metrics": {
+    "D": {
+      "n": 273,
+      "positive_n": 184,
+      "prevalence": 0.673992673992674,
+      "auc": 0.6177943331704935,
+      "brier": 0.21877772695466305,
+      "null_brier": 0.21972654939687905,
+      "bss": 0.0043181966167511465,
+      "offset": 0.12366491217067586,
+      "slope": 0.4570802518220877
+    },
+    "C": {
+      "n": 273,
+      "positive_n": 148,
+      "prevalence": 0.5421245421245421,
+      "auc": 0.5488108108108108,
+      "brier": 0.2773169445615641,
+      "null_brier": 0.24822552295079767,
+      "bss": -0.11719754385020598,
+      "offset": -0.5305537105989724,
+      "slope": 0.16393305973535352
+    },
+    "S": {
+      "n": 273,
+      "positive_n": 249,
+      "prevalence": 0.9120879120879121,
+      "auc": 0.6291834002677376,
+      "brier": 0.16745278721681747,
+      "null_brier": 0.08018355271102526,
+      "bss": -1.0883682694916645,
+      "offset": 1.954833620235613,
+      "slope": 0.46380899533950665
+    }
+  },
+  "point_differences": {
+    "D_minus_C": {
+      "auc": 0.06898352235968264,
+      "brier": -0.058539217606901034,
+      "bss": 0.12151574046695712,
+      "offset": 0.6542186227696483,
+      "slope": 0.29314719208673423
+    },
+    "C_minus_S": {
+      "auc": -0.08037258945692671,
+      "brier": 0.10986415734474661,
+      "bss": 0.9711707256414586,
+      "offset": -2.4853873308345853,
+      "slope": -0.29987593560415315
+    },
+    "D_minus_S": {
+      "auc": -0.011389067097244077,
+      "brier": 0.051324939737845576,
+      "bss": 1.0926864661084157,
+      "offset": -1.831168708064937,
+      "slope": -0.0067287435174189225
+    }
+  },
+  "pairwise_agreement": {
+    "D_vs_C": {
+      "agreement": 0.684981684981685,
+      "discordance": 0.315018315018315,
+      "kappa": 0.3509344244166759,
+      "positive_specific_agreement": 0.7409638554216867,
+      "negative_specific_agreement": 0.5981308411214953,
+      "up": 25,
+      "down": 61,
+      "mcnemar_exact_p": 0.00013037942991199537
+    },
+    "C_vs_S": {
+      "agreement": 0.63003663003663,
+      "discordance": 0.36996336996337,
+      "kappa": 0.20486201228479967,
+      "positive_specific_agreement": 0.7455919395465995,
+      "negative_specific_agreement": 0.3221476510067114,
+      "up": 101,
+      "down": 0,
+      "mcnemar_exact_p": 7.888609052210118e-31
+    },
+    "D_vs_S": {
+      "agreement": 0.7252747252747253,
+      "discordance": 0.27472527472527475,
+      "kappa": 0.2295970199796817,
+      "positive_specific_agreement": 0.8267898383371824,
+      "negative_specific_agreement": 0.336283185840708,
+      "up": 70,
+      "down": 5,
+      "mcnemar_exact_p": 9.817755603717254e-16
+    }
+  },
+  "joint_patterns": {
+    "001": 45,
+    "111": 123,
+    "101": 56,
+    "000": 19,
+    "011": 25,
+    "100": 5
+  },
+  "continuous_summaries": {
+    "D": {
+      "median": 1.3,
+      "q1": 1.0,
+      "q3": 1.9,
+      "min": 0.0,
+      "max": 12.9
+    },
+    "C": {
+      "median": 1.12,
+      "q1": 0.97,
+      "q3": 1.28,
+      "min": 0.66,
+      "max": 3.26
+    },
+    "S": {
+      "median": 1.84,
+      "q1": 1.38,
+      "q3": 2.44,
+      "min": 0.82,
+      "max": 4.93
+    },
+    "D_vs_C": {
+      "difference_median": 0.11999999999999988,
+      "absolute_difference_median": 0.27,
+      "within_0_1_mm": 0.2087912087912088,
+      "pearson_r": 0.2782503960896894,
+      "spearman_rho": 0.4463452912638787
+    },
+    "C_vs_S": {
+      "difference_median": -0.6499999999999999,
+      "absolute_difference_median": 0.6499999999999999,
+      "within_0_1_mm": 0.17582417582417584,
+      "pearson_r": 0.32413679457297845,
+      "spearman_rho": 0.33764807587184065
+    },
+    "D_vs_S": {
+      "difference_median": -0.31000000000000005,
+      "absolute_difference_median": 0.45999999999999996,
+      "within_0_1_mm": 0.10989010989010989,
+      "pearson_r": 0.2922764772331218,
+      "spearman_rho": 0.4238541317215252
+    }
+  },
+  "bootstrap_repetitions": 2000,
+  "bootstrap_seed": 20261213,
+  "bootstrap_ci": {
+    "R": [
+      -0.11355311355311354,
+      0.02930402930402931
+    ],
+    "D-C_auc": [
+      -0.005832346216048795,
+      0.1480645927770048
+    ],
+    "C-S_auc": [
+      -0.20785112820079177,
+      0.044376379239005705
+    ],
+    "D-S_auc": [
+      -0.1429246248519197,
+      0.13202613575255856
+    ],
+    "D-C_brier": [
+      -0.09018852281532523,
+      -0.030080648335981966
+    ],
+    "C-S_brier": [
+      0.08068892191056513,
+      0.14314577402138293
+    ],
+    "D-S_brier": [
+      0.023536551123178203,
+      0.07828611511157996
+    ],
+    "D-C_bss": [
+      0.008336897488662199,
+      0.24021651761634646
+    ],
+    "C-S_bss": [
+      0.4573261896578062,
+      1.987218693678119
+    ],
+    "D-S_bss": [
+      0.5896155459863032,
+      2.0799004045777596
+    ],
+    "D-C_offset": [
+      0.32579896153374305,
+      0.9879568109447477
+    ],
+    "C-S_offset": [
+      -2.9741872820188693,
+      -2.0718994821276233
+    ],
+    "D-S_offset": [
+      -2.331633448044981,
+      -1.400350128660046
+    ],
+    "D-C_slope": [
+      0.021300480735011635,
+      0.6171814115645433
+    ],
+    "C-S_slope": [
+      -0.77228559023097,
+      0.15486418897971366
+    ],
+    "D-S_slope": [
+      -0.5211156340356945,
+      0.5234125963241706
+    ]
+  },
+  "constraints": {
+    "point_difference_additivity": true,
+    "C_leq_S_all": true,
+    "YC_leq_YS_all": true,
+    "all_labels_resampled_together": true
+  }
+}
