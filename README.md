@@ -3,6 +3,8 @@
 
 This package corresponds to the IJMI revision of the carotid endpoint data-quality study. It separates empirical results from synthetic software tests.
 
+Public repository: https://github.com/teamhuang/ijmi-carotid-endpoint-analysis
+
 ## Reproduce the audit
 
 ```text
